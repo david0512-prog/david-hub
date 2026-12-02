@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Desafío Los Santos MTB</title>
+ <!-- PROPIO -->
+ <link rel="stylesheet" href="css/style.css">
+ <!-- FONT AWESOME -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+ <!-- GOOGLE FONTS -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+ <!-- Inicio del header -->
+ <header>
+  <div class="navegacion">
+   <a href="#inicio" class="logo">
+    <img src="img/logo.svg" alt="Desafío Los Santos MTB">
+   </a>
+   <!-- Checkbox oculto: abre y cierra el menú en celular sin usar JavaScript -->
+   <input type="checkbox" id="menu-check">
+   <nav>
+    <a href="#inicio" class="activo">Inicio</a>
+    <a href="#carrera">La Carrera</a>
+    <a href="#descubre">Descubre Los Santos</a>
+    <a href="#fanzone">Fan Zone</a>
+    <a href="#inscripciones">Inscripciones</a>
+    <a href="#contacto">Contacto</a>
+   </nav>
+   <a href="#formulario" class="btn btn-nav">Inscribirme</a>
+   <label for="menu-check" class="icons">
+    <i class="fa-solid fa-bars" id="menu-btn"></i>
+   </label>
+  </div>
+  <div class="header_content" id="inicio">
+   <div class="text_content">
+    <p class="etiquetas">Ciclismo · Naturaleza · Gastronomía · Cultura</p>
+    <h1>
+     Desafío
+     <span class="titulo-grande">Los Santos</span>
+     <span class="titulo-mtb">MTB</span>
+    </h1>
+    <p class="descripcion">
+     Una travesía deportiva e inmersiva en el corazón de Los Santos.
+    </p>
+    <div class="botones">
+     <a href="#formulario" class="btn">Inscríbete ahora <i class="fa-solid fa-arrow-right"></i></a>
+     <a href="#descubre" class="btn btn-borde">Explora la zona</a>
+    </div>
+   </div>
+   <p class="frase-hero">Montañas<br>- Ríos<br>Gente increíble</p>
+  </div>
+ </header>
+ <main>
+  <!-- Sección Información del evento -->
+  <section class="info" id="info">
+   <div class="row">
+    <div class="content">
+     <h4>Información del evento</h4>
+     <h2>Viví la aventura <span class="resaltado">de Los Santos</span></h2>
+     <p>
+      Desafío Los Santos MTB es una experiencia deportiva y turística que reúne a ciclistas y amantes de la naturaleza en el corazón de la Zona de Los Santos.
+     </p>
+     <p>
+      Disfrutá de emocionantes recorridos de montaña, paisajes espectaculares y la oportunidad de conocer nuestra cultura, gastronomía y tradición cafetalera.
+     </p>
+     <a href="#formulario" class="btn">Inscríbete ahora</a>
+     <a href="#descubre" class="btn-texto">Explora la zona <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="box-container">
+     <div class="box"><i class="fa-solid fa-mountain"></i><h5>Modalidad</h5><h3>Ciclismo de montaña</h3></div>
+     <div class="box"><i class="fa-solid fa-location-dot"></i><h5>Lugar</h5><h3>Zona de Los Santos</h3></div>
+     <div class="box"><i class="fa-solid fa-users"></i><h5>Participantes</h5><h3>Principiantes y experimentados</h3></div>
+     <div class="box"><i class="fa-solid fa-wand-magic-sparkles"></i><h5>Experiencia</h5><h3>Deporte, turismo y cultura</h3></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="categorias">
+   <div class="categoria"><i class="fa-solid fa-mountain"></i><h3>Ciclismo<br>de montaña</h3></div>
+   <div class="categoria"><i class="fa-solid fa-leaf"></i><h3>Naturaleza<br>única</h3></div>
+   <div class="categoria"><i class="fa-solid fa-utensils"></i><h3>Gastronomía<br>local</h3></div>
+   <div class="categoria"><i class="fa-solid fa-music"></i><h3>Cultura<br>y música</h3></div>
+  </section>
+
+  <!-- Sección La Carrera -->
+  <section class="carrera" id="carrera">
+   <div class="row">
+    <div class="content">
+     <h4>La carrera</h4>
+     <h2>Rutas, etapas y grandes retos</h2>
+     <p>
+      Recorre paisajes únicos, desde cerros hasta ríos, en un evento diseñado para poner a prueba tu resistencia y disfrutar de la naturaleza.
+     </p>
+     <a href="#" class="btn btn-borde">Ver información completa <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="lista">
+     <div class="item"><i class="fa-solid fa-route"></i><h3>Rutas y altimetría</h3></div>
+     <div class="item"><i class="fa-solid fa-users"></i><h3>Categorías</h3></div>
+     <div class="item"><i class="fa-solid fa-file-lines"></i><h3>Reglamento</h3></div>
+     <div class="item"><i class="fa-solid fa-shirt"></i><h3>Uniforme incluido</h3></div>
+    </div>
+    <div class="etapas">
+     <img src="img/etapa-1.png" alt="Etapa 1: 45 km, 1.350 m+">
+     <img src="img/etapa-2.png" alt="Etapa 2: 56 km, 1.500 m+">
+    </div>
+   </div>
+  </section>
+
+  <!-- Sección Kit de inscripción -->
+  <section class="kit" id="kit">
+   <div class="row">
+    <div class="content">
+     <h4>Kit de inscripción</h4>
+     <h2>Un uniforme de colección</h2>
+     <p>
+      El <b>paquete</b> de inscripción incluye un uniforme oficial diseñado especialmente para el evento. Moderno, cómodo y con un diseño único cada año.
+     </p>
+     <a href="#" class="btn btn-borde btn-oscuro">Ver el uniforme <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="prendas">
+     <img src="img/uniforme.png" alt="Uniforme oficial del evento: jersey frente, jersey espalda y culote">
+    </div>
+   </div>
+  </section>
+
+  <!-- Sección Descubre Los Santos -->
+  <section class="descubre" id="descubre">
+   <div class="row">
+    <div class="content">
+     <h4>Descubre Los Santos</h4>
+     <h2>Turismo, gastronomía y gente local</h2>
+     <p>
+      Aprovecha tu visita para conocer hospedajes, restaurantes, tours y cooperativas de la zona. Apoya a los negocios locales y vive la auténtica experiencia de Los Santos.
+     </p>
+     <a href="#" class="btn btn-borde">Ver todo lo que puedes hacer <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="box-container">
+     <div class="box" style="background-image: url(img/hospedajes.png);"><i class="fa-solid fa-house"></i><h3>Hospedajes</h3></div>
+     <div class="box" style="background-image: url(img/restaurantes.png);"><i class="fa-solid fa-utensils"></i><h3>Restaurantes</h3></div>
+     <div class="box" style="background-image: url(img/tours.png);"><i class="fa-solid fa-camera"></i><h3>Tours y naturaleza</h3></div>
+     <div class="box" style="background-image: url(img/cafe-coop.png);"><i class="fa-solid fa-mug-hot"></i><h3>Café y cooperativas</h3></div>
+    </div>
+   </div>
+  </section>
+
+  <!-- Sección Fan Zone -->
+  <section class="fanzone" id="fanzone">
+   <div class="row">
+    <div class="content">
+     <h4>Fan Zone &amp; Festival</h4>
+     <h2>Música, marcas y buen ambiente</h2>
+     <p>
+      Disfruta de presentaciones en vivo, actividades culturales y la presencia de marcas que apoyan el evento.
+     </p>
+     <a href="#" class="btn btn-borde">Ver cronograma <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="lista">
+     <div class="item"><i class="fa-solid fa-guitar"></i><div><h3>Actividades</h3><p>Conciertos</p></div></div>
+     <div class="item"><i class="fa-solid fa-store"></i><div><h3>Zona de marcas</h3><p>Patrocinadores</p></div></div>
+     <div class="item"><i class="fa-solid fa-couch"></i><div><h3>Espacios de descanso</h3><p>Fan Zone</p></div></div>
+    </div>
+   </div>
+  </section>
+
+  <!-- Patrocinadores -->
+  <section class="patrocinadores">
+   <h4>Nos acompañan</h4>
+   <div class="marcas">
+    <span class="marca trek">TREK</span>
+    <span class="marca shimano">SHIMANO</span>
+    <span class="marca specialized">SPECIALIZED</span>
+    <span class="marca"><i class="fa-solid fa-mug-saucer"></i> Café de<br>Los Santos</span>
+    <span class="marca"><i class="fa-solid fa-mountain"></i> Cooperativa<br>Los Santos</span>
+    <span class="marca icoder">ICODER</span>
+    <span class="marca mas">Y más...</span>
+   </div>
+  </section>
+
+  <!-- Sección Inscripciones (formulario) -->
+  <section class="inscripcion" id="inscripciones">
+   <div class="row">
+    <div class="content" id="formulario">
+     <h4>Inscripciones</h4>
+     <h2>Inscribite al <span class="resaltado">Desafío Los Santos</span></h2>
+     <p>
+      Completá el formulario y asegurá tu lugar en la aventura. Cupo limitado por categoría.
+     </p>
+     <div class="beneficio"><i class="fa-solid fa-shirt"></i><h3>Uniforme oficial de colección incluido</h3></div>
+     <div class="beneficio"><i class="fa-solid fa-route"></i><h3>Rutas para principiantes y experimentados</h3></div>
+     <div class="beneficio"><i class="fa-solid fa-music"></i><h3>Acceso a la Fan Zone y al festival</h3></div>
+    </div>
+    <form action="">
+     <div class="inputBox">
+      <label for="nombre">Nombre completo *</label>
+      <input type="text" name="nombre" id="nombre" placeholder="Tu nombre y apellidos">
+     </div>
+     <div class="fila">
+      <div class="inputBox">
+       <label for="correo">Correo electrónico *</label>
+       <input type="email" name="correo" id="correo" placeholder="tucorreo@ejemplo.com">
+      </div>
+      <div class="inputBox">
+       <label for="telefono">Teléfono</label>
+       <input type="tel" name="telefono" id="telefono" placeholder="8888 8888">
+      </div>
+     </div>
+     <div class="fila">
+      <div class="inputBox">
+       <label for="categoria">Categoría *</label>
+       <select name="categoria" id="categoria">
+        <option value="">Elegí tu categoría</option>
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="experimentado">Experimentado</option>
+       </select>
+      </div>
+      <div class="inputBox">
+       <label for="edad">Edad</label>
+       <input type="number" name="edad" id="edad" placeholder="Años">
+      </div>
+     </div>
+     <div class="inputBox">
+      <label for="talla">Talla de uniforme *</label>
+      <select name="talla" id="talla">
+       <option value="">Elegí tu talla</option>
+       <option value="s">S</option>
+       <option value="m">M</option>
+       <option value="l">L</option>
+       <option value="xl">XL</option>
+      </select>
+     </div>
+     <div class="inputBox">
+      <label for="mensaje">Mensaje o consulta</label>
+      <textarea name="mensaje" id="mensaje" rows="3" placeholder="¿Tenés alguna duda sobre el evento?"></textarea>
+     </div>
+     <button type="submit" class="btn">Enviar inscripción <i class="fa-solid fa-arrow-right"></i></button>
+    </form>
+   </div>
+  </section>
+ </main>
+
+ <footer id="contacto">
+  <div class="footer-principal">
+   <a href="#inicio" class="logo"><img src="img/logo.svg" alt="Desafío Los Santos MTB"></a>
+   <div class="centro">
+    <div class="links">
+     <a href="#inicio">Inicio</a>
+     <a href="#carrera">La Carrera</a>
+     <a href="#descubre">Descubre Los Santos</a>
+     <a href="#fanzone">Fan Zone</a>
+     <a href="#inscripciones">Inscripciones</a>
+     <a href="#contacto">Contacto</a>
+    </div>
+    <div class="share">
+     <a href="#" class="fab fa-facebook"></a>
+     <a href="#" class="fab fa-instagram"></a>
+     <a href="#" class="fab fa-youtube"></a>
+     <a href="#" class="fab fa-tiktok"></a>
+    </div>
+   </div>
+   <div class="contacto">
+    <p><i class="fa-regular fa-envelope"></i> info@desafiolossantos.com</p>
+    <p><i class="fa-solid fa-location-dot"></i> Los Santos, San José, Costa Rica</p>
+   </div>
+  </div>
+  <div class="credit">
+   <p>© 2026 Desafío Los Santos MTB. Todos los derechos reservados.</p>
+   <p><a href="#">Términos y condiciones</a> | <a href="#">Política de privacidad</a></p>
+  </div>
+ </footer>
+</body>
+</html>

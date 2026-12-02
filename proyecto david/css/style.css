@@ -1,0 +1,735 @@
+:root{
+ --verde-oscuro: #0f1c15;
+ --verde-medio: #1b3a28;
+ --verde: #2f6b3a;
+ --naranja: #e0701f;
+ --naranja-hover: #b85a14;
+ --rojo: #b3261e;
+ --crema: #efece6;
+ --white: #fff;
+ --parrafo: #d6d6d0;
+ --texto-oscuro: #26302a;
+ --border: 0.1rem solid rgba(255,255,255,.3);
+ --border-oscuro: 0.1rem solid rgba(0,0,0,.4);
+}
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+ text-decoration: none;
+ /* Aquí no uso capitalize porque el diseño mezcla mayúsculas y minúsculas */
+ text-transform: none;
+ font-family: "Roboto",sans-serif;
+ /* Para el borde de los formularios */
+ outline: none;
+ border: 0;
+}
+/* rem:Equivalencia básica:
+1rem = 16px (si no se modifica el elemento raíz)
+2rem = 32px
+0.5rem = 8px*/
+html{
+ font-size: 14px;
+ scroll-padding-top: 9rem;
+ /* Altura de la barra de navegación fija */
+ scroll-behavior: smooth;
+}
+body{
+ background: var(--verde-oscuro);
+}
+img{
+ max-width: 100%;
+}
+
+header{
+ display: flex;
+ flex-direction: column;
+ min-height: 100vh;
+}
+header .navegacion{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 1rem 7%;
+ border-bottom: var(--border);
+ position: fixed;
+ top: 0;
+ left: 0;
+ right: 0;
+ z-index: 1000;
+ background-color: var(--verde-oscuro);
+}
+header .logo img{
+ height: 5rem;
+}
+header .navegacion nav a{
+ font-size: 1.2rem;
+ margin: 0 1rem;
+ color: var(--white);
+ transition: all .5s ease-in-out;
+}
+header .navegacion nav a:hover,
+header .navegacion nav a.activo{
+ color: var(--naranja);
+ border-bottom: .1rem solid var(--naranja);
+ padding-bottom: .5rem;
+}
+/* se oculta solo sirve para abrir el menu */
+header #menu-check{
+ display: none;
+}
+header .icons i{
+ color: var(--white);
+ /* cursor pointer activa la manita para que se sepa que se puede dar click*/
+ cursor: pointer;
+ font-size: 2.5rem;
+ transition: all .5s ease-in-out;
+}
+header .icons i:hover{
+ color: var(--naranja);
+}
+/* display:none desaparece lo que esté seleccionado */
+header .icons{
+ display: none;
+}
+header .header_content{
+ flex: 1;
+ min-height: 100vh;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ position: relative;
+ background: linear-gradient(90deg, rgba(15,28,21,.6) 0%, rgba(15,28,21,.1) 60%, rgba(15,28,21,0) 100%), url(../img/hero.png) center no-repeat;
+ background-size: cover;
+ padding-top: 8rem;
+}
+header .header_content .text_content{
+ max-width: 55rem;
+ padding: 2rem 7%;
+}
+header .header_content .etiquetas{
+ font-size: 1.1rem;
+ letter-spacing: .2rem;
+ color: var(--parrafo);
+ text-transform: uppercase;
+ margin-bottom: 1.5rem;
+}
+header .header_content .text_content h1{
+ font-size: 5rem;
+ font-weight: 900;
+ /* uppercase es para todo en mayúscula */
+ text-transform: uppercase;
+ color: var(--white);
+ line-height: 5rem;
+}
+header .header_content .titulo-grande{
+ display: block;
+ font-size: 7rem;
+ font-style: italic;
+ line-height: 6rem;
+ text-transform: none;
+ margin-top: .5rem;
+}
+header .header_content .titulo-mtb{
+ display: block;
+ text-align: right;
+ color: var(--naranja);
+ font-size: 3.5rem;
+ font-style: italic;
+ margin-top: -1rem;
+ padding-right: 1rem;
+}
+header .header_content .descripcion{
+ font-size: 1.8rem;
+ font-weight: 500;
+ line-height: 2.4rem;
+ padding: 2rem 0;
+ color: var(--white);
+}
+header .header_content .botones{
+ display: flex;
+ flex-wrap: wrap;
+ gap: 1.5rem;
+}
+header .header_content .frase-hero{
+ position: absolute;
+ right: 3%;
+ bottom: 4rem;
+ color: var(--white);
+ font-style: italic;
+ font-size: 1.8rem;
+ line-height: 2.4rem;
+ transform: rotate(-12deg);
+}
+.btn{
+ display: inline-block;
+ padding: 1rem 2.8rem;
+ font-size: 1.3rem;
+ font-weight: 700;
+ color: var(--white);
+ background: var(--naranja);
+ border-radius: 5rem;
+ cursor: pointer;
+ transition: all .2s ease-in-out;
+}
+.btn i{
+ margin-left: .8rem;
+}
+.btn:hover{
+ letter-spacing: 0.1rem;
+ background-color: var(--naranja-hover);
+}
+.btn-borde{
+ background: transparent;
+ border: .1rem solid var(--white);
+}
+.btn-borde:hover{
+ background-color: var(--white);
+ color: var(--verde-oscuro);
+}
+.btn-oscuro{
+ color: var(--verde-oscuro);
+ border: .1rem solid var(--verde-oscuro);
+}
+.btn-oscuro:hover{
+ background-color: var(--verde-oscuro);
+ color: var(--white);
+}
+.btn-nav{
+ padding: .8rem 2.2rem;
+}
+
+/* ---------- SECCIONES ---------- */
+section{
+ padding: 2rem 7%;
+}
+main h4{
+ font-size: 1.1rem;
+ letter-spacing: .2rem;
+ text-transform: uppercase;
+ color: var(--parrafo);
+ padding-bottom: 1rem;
+}
+main h2{
+ font-size: 3rem;
+ line-height: 3.2rem;
+ color: var(--white);
+ padding-bottom: 1.5rem;
+}
+main h3{
+ font-size: 1.4rem;
+ color: var(--white);
+}
+main .row{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 2rem;
+ flex-wrap: wrap;
+}
+main .row .content{
+ flex: 1 1 30rem;
+ max-width: 40rem;
+}
+main .row .content p{
+ font-size: 1.3rem;
+ color: var(--parrafo);
+ line-height: 1.8;
+ padding-bottom: 2rem;
+}
+
+/* Franja de categorías */
+main .categorias{
+ display: flex;
+ justify-content: space-around;
+ flex-wrap: wrap;
+ gap: 2rem;
+ background: var(--verde-oscuro);
+ padding: 2.5rem 7%;
+}
+main .categorias .categoria{
+ flex: 1 1 15rem;
+ text-align: center;
+ border-right: var(--border);
+}
+main .categorias .categoria:last-child{
+ border-right: 0;
+}
+main .categorias .categoria i{
+ color: var(--white);
+ font-size: 3rem;
+ padding-bottom: 1rem;
+}
+
+/* La carrera */
+main .carrera{
+ background: linear-gradient(90deg, rgba(15,28,21,.85), rgba(15,28,21,.6)), url(../img/carrera-fondo.png) center no-repeat;
+ background-size: cover;
+ padding: 5rem 7%;
+}
+main .carrera .lista{
+ flex: 1 1 20rem;
+ display: flex;
+ flex-direction: column;
+ gap: 2rem;
+}
+main .carrera .lista .item{
+ display: flex;
+ align-items: center;
+ gap: 1.5rem;
+}
+main .carrera .lista .item i{
+ color: var(--white);
+ font-size: 2.2rem;
+ width: 3rem;
+ text-align: center;
+}
+main .carrera .lista .item h3{
+ font-size: 1.2rem;
+}
+main .carrera .etapas{
+ flex: 2 1 40rem;
+ display: flex;
+ gap: 1rem;
+ flex-wrap: wrap;
+}
+main .carrera .etapas img{
+ flex: 1 1 20rem;
+ width: 45%;
+ border-radius: 1rem;
+}
+
+/* Kit de inscripción */
+main .kit{
+ background: var(--crema);
+ padding: 4rem 7%;
+}
+main .kit h4,
+main .kit h2,
+main .kit .row .content p{
+ color: var(--texto-oscuro);
+}
+main .kit .prendas{
+ flex: 2 1 40rem;
+}
+main .kit .prendas img{
+ width: 100%;
+ border-radius: 1rem;
+}
+
+/* Descubre Los Santos */
+main .descubre{
+ background: linear-gradient(rgba(15,28,21,.25), rgba(15,28,21,.25)), url(../img/cafe-fondo.png) center no-repeat;
+ background-size: cover;
+ padding: 4rem 7%;
+}
+main .descubre .box-container{
+ flex: 2 1 45rem;
+ display: flex;
+ gap: 1rem;
+ flex-wrap: wrap;
+ justify-content: center;
+}
+main .descubre .box-container .box{
+ position: relative;
+ width: 20rem;
+ height: 26rem;
+ display: flex;
+ flex-direction: column;
+ justify-content: flex-end;
+ align-items: center;
+ padding: 1.5rem 1rem;
+ text-align: center;
+ border: var(--border);
+ background-size: cover;
+ background-position: center;
+ transition: all .2s ease-in-out;
+}
+main .descubre .box-container .box::before{
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: linear-gradient(transparent 50%, rgba(15,28,21,.85));
+}
+main .descubre .box-container .box i,
+main .descubre .box-container .box h3{
+ position: relative;
+}
+main .descubre .box-container .box i{
+ color: var(--white);
+ font-size: 2.2rem;
+ padding-bottom: .5rem;
+}
+main .descubre .box-container .box h3{
+ font-size: 1.2rem;
+}
+main .descubre .box-container .box:hover{
+ border-color: var(--naranja);
+ transform: translateY(-.5rem);
+}
+
+/* Fan Zone */
+main .fanzone{
+ background: linear-gradient(rgba(15,28,21,.35), rgba(15,28,21,.35)), url(../img/festival.png) center no-repeat;
+ background-size: cover;
+ padding: 8rem 7%;
+}
+main .fanzone .row .content{
+ border-left: .3rem solid var(--naranja);
+ padding-left: 2rem;
+}
+main .fanzone .lista{
+ flex: 1 1 20rem;
+ background: rgba(15,28,21,.8);
+ border-radius: 1rem;
+ padding: 2rem;
+ display: flex;
+ flex-direction: column;
+ gap: 2rem;
+}
+main .fanzone .lista .item{
+ display: flex;
+ align-items: center;
+ gap: 1.5rem;
+}
+main .fanzone .lista .item i{
+ color: var(--white);
+ font-size: 2.4rem;
+ width: 3rem;
+ text-align: center;
+}
+main .fanzone .lista .item h3{
+ font-size: 1.2rem;
+}
+main .fanzone .lista .item p{
+ font-size: 1.1rem;
+ padding: 0;
+ color: var(--parrafo);
+}
+
+/* Patrocinadores */
+main .patrocinadores{
+ background: var(--crema);
+ padding: 2.5rem 7%;
+}
+main .patrocinadores h4{
+ color: var(--texto-oscuro);
+}
+main .patrocinadores .marcas{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 2rem;
+}
+main .patrocinadores .marca{
+ font-size: 1.4rem;
+ font-weight: 500;
+ color: var(--texto-oscuro);
+}
+main .patrocinadores .trek{
+ font-size: 2.2rem;
+ font-weight: 900;
+ font-style: italic;
+}
+main .patrocinadores .shimano{
+ font-size: 2rem;
+ font-weight: 800;
+ letter-spacing: .1rem;
+}
+main .patrocinadores .specialized{
+ font-size: 2rem;
+ font-weight: 900;
+ font-style: italic;
+}
+main .patrocinadores .icoder{
+ font-size: 2rem;
+ font-weight: 900;
+ font-style: italic;
+ color: var(--rojo);
+}
+main .patrocinadores .mas{
+ font-size: 1.2rem;
+ letter-spacing: .1rem;
+ text-transform: uppercase;
+}
+
+/* Información del evento */
+main .info{
+ background: var(--crema);
+ padding: 5rem 7%;
+}
+main .info h4,
+main .info h2,
+main .info .row .content p{
+ color: var(--texto-oscuro);
+}
+main .info h4,
+main .inscripcion h4{
+ color: var(--naranja);
+}
+main .resaltado{
+ display: block;
+ color: var(--naranja);
+ font-style: italic;
+ font-size: 2.4rem;
+}
+main .info .btn-texto{
+ margin-left: 2rem;
+ font-size: 1.2rem;
+ color: var(--texto-oscuro);
+}
+main .info .btn-texto:hover{
+ color: var(--naranja);
+}
+main .info .box-container{
+ flex: 1 1 40rem;
+ max-width: 50rem;
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 1rem;
+}
+main .info .box-container .box{
+ background: var(--verde-oscuro);
+ border-radius: 1rem;
+ padding: 1.5rem;
+}
+main .info .box-container .box i{
+ color: var(--naranja);
+ font-size: 1.8rem;
+ padding-bottom: 1rem;
+}
+main .info .box-container .box h5{
+ font-size: .9rem;
+ letter-spacing: .1rem;
+ text-transform: uppercase;
+ color: var(--parrafo);
+ padding-bottom: .5rem;
+}
+main .info .box-container .box h3{
+ font-size: 1.2rem;
+}
+
+/* Inscripciones (formulario) */
+main .inscripcion{
+ background: var(--crema);
+ padding: 4rem 7%;
+}
+main .inscripcion h2,
+main .inscripcion .row .content p{
+ color: var(--texto-oscuro);
+}
+main .inscripcion .beneficio{
+ display: flex;
+ align-items: center;
+ gap: 1rem;
+ padding: 1rem 0;
+}
+main .inscripcion .beneficio i{
+ color: var(--naranja);
+ font-size: 1.8rem;
+ width: 3rem;
+}
+main .inscripcion .beneficio h3{
+ color: var(--texto-oscuro);
+ font-size: 1.1rem;
+}
+main .inscripcion form{
+ flex: 1 1 45rem;
+ max-width: 60rem;
+ background: var(--verde-oscuro);
+ border-radius: 1rem;
+ padding: 2.5rem;
+ text-align: center;
+}
+main .inscripcion form .fila{
+ display: flex;
+ gap: 1.5rem;
+ flex-wrap: wrap;
+}
+main .inscripcion form .fila .inputBox{
+ flex: 1 1 15rem;
+}
+main .inscripcion form .inputBox{
+ display: flex;
+ flex-direction: column;
+ text-align: left;
+ margin-bottom: 1.5rem;
+}
+main .inscripcion form .inputBox label{
+ font-size: .9rem;
+ letter-spacing: .1rem;
+ text-transform: uppercase;
+ color: var(--parrafo);
+ padding-bottom: .5rem;
+}
+main .inscripcion form .inputBox input,
+main .inscripcion form .inputBox select,
+main .inscripcion form .inputBox textarea{
+ width: 100%;
+ padding: 1.2rem;
+ font-size: 1.2rem;
+ color: var(--white);
+ background: var(--verde-medio);
+ border: var(--border);
+ border-radius: .5rem;
+}
+main .inscripcion form .inputBox input:focus,
+main .inscripcion form .inputBox select:focus,
+main .inscripcion form .inputBox textarea:focus{
+ border-color: var(--naranja);
+}
+main .inscripcion form .btn{
+ width: 80%;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+ display: flex;
+ flex-direction: column;
+ padding: 2rem 7%;
+ background: var(--verde-oscuro);
+}
+footer .footer-principal{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 2rem;
+ padding-bottom: 2rem;
+ border-bottom: var(--border);
+}
+footer .logo img{
+ height: 5rem;
+}
+footer .links{
+ display: flex;
+ justify-content: center;
+ flex-wrap: wrap;
+ gap: 2rem;
+ padding-bottom: 1.5rem;
+}
+footer .links a{
+ color: var(--parrafo);
+ font-size: 1.1rem;
+}
+footer .links a:hover{
+ color: var(--naranja);
+}
+footer .centro{
+ text-align: center;
+}
+footer .share a{
+ font-size: 1.8rem;
+ color: var(--white);
+ margin: 0 .8rem;
+ transition: all .2s ease-in-out;
+}
+footer .share a:hover{
+ color: var(--naranja);
+}
+footer .contacto p{
+ color: var(--parrafo);
+ font-size: 1.1rem;
+ padding: .5rem 0;
+}
+footer .contacto i{
+ margin-right: .8rem;
+}
+footer .credit{
+ display: flex;
+ justify-content: space-between;
+ flex-wrap: wrap;
+ gap: 1rem;
+ padding-top: 1.5rem;
+}
+footer .credit p,
+footer .credit a{
+ font-size: 1rem;
+ color: var(--parrafo);
+ font-weight: lighter;
+}
+footer .credit a:hover{
+ color: var(--naranja);
+}
+
+/* Media Queries */
+/* Tablet */
+@media (max-width:991px){
+ html{
+  font-size: 12px;
+ }
+ header .icons{
+  display: inline-block;
+ }
+ header .btn-nav{
+  display: none;
+ }
+ header .navegacion nav{
+  width: 30rem;
+  height: calc(100vh - 9.5rem);
+  position: absolute;
+  top: 100%;
+  right: -100%;
+  background-color: var(--crema);
+  transition: all .3s ease-in-out;
+ }
+ /* Cuando el checkbox está marcado, el menú aparece */
+ header #menu-check:checked ~ nav{
+  right: 0;
+ }
+ header .navegacion nav a{
+  color: var(--verde-oscuro);
+  display: block;
+  margin: 1.5rem;
+  padding: .5rem;
+  font-size: 1.8rem;
+ }
+ header .header_content .frase-hero{
+  display: none;
+ }
+ main .row .content{
+  max-width: 100%;
+ }
+ main .categorias .categoria{
+  border-right: 0;
+ }
+ main .info .box-container{
+  max-width: 100%;
+ }
+ footer .footer-principal{
+  justify-content: center;
+  text-align: center;
+ }
+}
+/* Celular */
+@media (max-width:600px){
+ html{
+  font-size: 10px;
+ }
+ header .header_content .text_content h1{
+  font-size: 4rem;
+  line-height: 4rem;
+ }
+ header .header_content .titulo-grande{
+  font-size: 5.5rem;
+  line-height: 5rem;
+ }
+ main .descubre .box-container .box{
+  width: 45%;
+  height: 20rem;
+ }
+ main .patrocinadores .marcas{
+  justify-content: center;
+ }
+ main .info .box-container{
+  grid-template-columns: 1fr;
+ }
+ main .inscripcion form{
+  padding: 1.5rem;
+ }
+ footer .credit{
+  justify-content: center;
+  text-align: center;
+ }
+}
